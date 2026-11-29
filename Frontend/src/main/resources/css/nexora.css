@@ -1,0 +1,53 @@
+* { -fx-font-family: "Segoe UI", "Arial", sans-serif; }
+.root { -fx-font-size: 14px; -fx-background-color: #F8F7F2; }
+.login-page { -fx-background-color: #F8F7F2; }
+.brand-panel { -fx-background-color: #E8EDE5; }
+.brand-mark { -fx-text-fill: #48664B; -fx-font-size: 20px; -fx-font-weight: bold; }
+.brand-heading { -fx-text-fill: #343A34; -fx-font-size: 39px; -fx-font-weight: bold; -fx-line-spacing: 3px; }
+.brand-description { -fx-text-fill: #777C75; -fx-font-size: 16px; -fx-max-width: 380px; -fx-line-spacing: 5px; }
+.eyebrow { -fx-text-fill: #69816B; -fx-font-size: 11px; -fx-font-weight: bold; -fx-padding: 35px 0 0 0; }
+.login-side { -fx-background-color: #F8F7F2; }
+.section-heading { -fx-text-fill: #343A34; -fx-font-size: 27px; -fx-font-weight: bold; }
+.subtle-text { -fx-text-fill: #777C75; -fx-font-size: 13px; -fx-line-spacing: 3px; }
+.hint-text { -fx-text-fill: #777C75; -fx-font-size: 12px; }
+.field-label { -fx-text-fill: #343A34; -fx-font-size: 13px; -fx-font-weight: bold; }
+.text-field, .password-field { -fx-background-color: white; -fx-background-radius: 8px; -fx-border-color: #D8DED3; -fx-border-radius: 8px; -fx-padding: 12px 13px; -fx-pref-height: 44px; }
+.text-field:focused, .password-field:focused { -fx-border-color: #7C9C7E; }
+.button { -fx-cursor: hand; -fx-padding: 11px 15px; -fx-background-radius: 8px; -fx-font-size: 13px; -fx-font-weight: bold; }
+.primary-button { -fx-background-color: #638169; -fx-text-fill: white; }
+.primary-button:hover { -fx-background-color: #48664B; }
+.outline-button { -fx-background-color: transparent; -fx-border-color: #A8B89A; -fx-border-radius: 8px; -fx-text-fill: #48664B; }
+.outline-button:hover { -fx-background-color: #EEF2EA; }
+.quiet-button { -fx-background-color: transparent; -fx-text-fill: #536D56; }
+.quiet-button:hover { -fx-background-color: #E8EDE5; }
+.notice-text { -fx-text-fill: #7A6B55; -fx-font-size: 12px; -fx-line-spacing: 3px; }
+.plain-page { -fx-background-color: #F8F7F2; }
+.workspace { -fx-background-color: #F8F7F2; }
+.sidebar { -fx-background-color: #F1EEE6; -fx-padding: 27px 15px; }
+.sidebar-logo { -fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #48664B; -fx-padding: 0 0 7px 8px; }
+.sidebar-caption { -fx-font-size: 10px; -fx-text-fill: #777C75; -fx-padding: 0 0 24px 8px; }
+.nav-button { -fx-background-color: transparent; -fx-text-fill: #526057; -fx-alignment: CENTER_LEFT; -fx-padding: 10px 13px; -fx-font-size: 12px; -fx-font-weight: normal; }
+.nav-button:hover { -fx-background-color: #E8EDE5; }
+.nav-active { -fx-background-color: #DDE8D8; -fx-text-fill: #3F654A; -fx-font-weight: bold; }
+.main-scroll { -fx-background: #F8F7F2; -fx-background-color: #F8F7F2; -fx-border-color: transparent; }
+.main-scroll > .viewport { -fx-background-color: #F8F7F2; }
+.stat-card, .content-card { -fx-background-color: white; -fx-background-radius: 12px; -fx-padding: 23px; -fx-border-color: #E8EDE5; -fx-border-radius: 12px; }
+.stat-value { -fx-font-size: 29px; -fx-font-weight: bold; -fx-text-fill: #48664B; }
+.card-heading { -fx-font-size: 17px; -fx-font-weight: bold; -fx-text-fill: #343A34; }
+
+/* Sticky Sign out footer below the independently scrolling navigation. */
+.sidebar-frame { -fx-background-color: #F1EEE6; }
+.sidebar-scroll { -fx-background-color: #F1EEE6; -fx-background: #F1EEE6; -fx-border-color: transparent; }
+.sidebar-scroll > .viewport { -fx-background-color: #F1EEE6; }
+.sidebar-footer { -fx-background-color: #F1EEE6; -fx-padding: 10px 14px 14px 14px; -fx-border-color: #D8DED3 transparent transparent transparent; }
+.sign-out-button { -fx-background-color: #E8EDE5; -fx-text-fill: #48664B; -fx-font-weight: bold; }
+.sign-out-button:hover { -fx-background-color: #DDE8D8; }
+
+/* Honest manual-first integration previews. These have no network actions. */
+.coming-soon-card { -fx-background-color: #E8EDE5; -fx-background-radius: 14px; -fx-border-color: #C5D2C0; -fx-border-radius: 14px; -fx-padding: 24px; }
+.coming-soon-title { -fx-text-fill: #343A34; -fx-font-size: 17px; -fx-font-weight: bold; }
+.coming-soon-tag { -fx-text-fill: #48664B; -fx-background-color: #D6E2D2; -fx-background-radius: 20px; -fx-padding: 5px 10px; -fx-font-size: 10px; -fx-font-weight: bold; }
+.coming-soon-description { -fx-text-fill: #56665A; -fx-font-size: 13px; -fx-line-spacing: 3px; }
+
+/* Visible sign-out action near the signed-in student name. */
+.sidebar .sign-out-button { -fx-background-color: #DDE8D8; -fx-text-fill: #2E5A39; -fx-font-weight: bold; -fx-border-color: #A8B89A; -fx-border-radius: 8px; }

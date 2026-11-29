@@ -1,0 +1,27 @@
+# Java and Maven generated outputs
+**/target/
+**/bin/
+*.class
+*.jar
+
+# Editor and IDE generated files
+.vscode/
+.idea/
+**/.classpath
+**/.project
+**/.settings/
+.DS_Store
+
+# Local credentials and private overrides
+.env
+.env.*
+**/application-local.properties
+**/application-secret.properties
+**/secrets.*
+*.pem
+*.key
+
+# Developer archives, build logs, backup files
+*.zip
+*.bak
+*.log
